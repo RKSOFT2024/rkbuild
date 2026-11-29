@@ -1293,7 +1293,7 @@
       "cloud_upload_visible": true,
       "message": "",
       "domain": "kawsarv2ray.xyz",
-      "post_api": "/v1/json/update",
+      "post_api": "/api/edit.php",
       "get_api": "/api/master/app.php?hash=0ae14fb2f80f7e1d16c1",
       "hash": "0ae14fb2f80f7e1d16c1"
     }
