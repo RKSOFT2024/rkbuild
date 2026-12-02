@@ -734,18 +734,6 @@
       "hash": "90d543fe2bfd3674a567"
     }
   ],
-  "Riman": [
-    {
-      "User": "Riman",
-      "app_name": "Abdullah VPN",
-      "status": "online",
-      "password": "Riman73363728",
-      "domain": "rahivipvpn.xyz",
-      "post_api": "/v1/json/update",
-      "get_api": "/api/app?json=e55445992ab46f01b826",
-      "hash": "e55445992ab46f01b826"
-    }
-  ],
   "ShuvoBarta": [
     {
       "User": "ShuvoBarta",
@@ -1572,6 +1560,21 @@
       "post_api": "/api/files/update",
       "get_api": "/api/files/app?json=a3ac202548b65362a7ea",
       "hash": "a3ac202548b65362a7ea"
+    }
+  ],
+  "Riman15": [
+    {
+      "User": "Riman15",
+      "app_name": "Abdullah VPN",
+      "status": "online",
+      "password": "Riman73363728",
+      "upload_type": "api",
+      "cloud_upload_visible": true,
+      "message": "",
+      "domain": "rahivipvpn.xyz",
+      "post_api": "/v1/json/update",
+      "get_api": "/api/app?json=e55445992ab46f01b826",
+      "hash": "e55445992ab46f01b826"
     }
   ]
 }
