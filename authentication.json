@@ -1576,5 +1576,20 @@
       "get_api": "/api/app?json=e55445992ab46f01b826",
       "hash": "e55445992ab46f01b826"
     }
+  ],
+  "Chand720": [
+    {
+      "User": "Chand720",
+      "app_name": "GS V2Ray Pro",
+      "status": "online",
+      "password": "Chand269",
+      "upload_type": "api",
+      "cloud_upload_visible": true,
+      "message": "",
+      "domain": "gsv2ray.xyz",
+      "post_api": "/v1/json/update",
+      "get_api": "/api/app?json=84d1476f65b6f82ba6fd",
+      "hash": "84d1476f65b6f82ba6fd"
+    }
   ]
 }
