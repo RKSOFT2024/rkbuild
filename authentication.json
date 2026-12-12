@@ -1594,5 +1594,20 @@
       "get_api": "/api/app?json=84d1476f65b6f82ba6fd",
       "hash": "84d1476f65b6f82ba6fd"
     }
+  ],
+  "Azizur72": [
+    {
+      "User": "Azizur72",
+      "app_name": "GoFast VPN",
+      "status": "online",
+      "password": "Rahman64",
+      "upload_type": "api",
+      "cloud_upload_visible": true,
+      "message": "",
+      "domain": "goldenv2ray.xyz",
+      "post_api": "/v1/json/update",
+      "get_api": "/api/app?json=f69ffb42c3424c2bd4f3",
+      "hash": "f69ffb42c3424c2bd4f3"
+    }
   ]
 }
