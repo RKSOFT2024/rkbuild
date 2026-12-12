@@ -1609,5 +1609,20 @@
       "get_api": "/api/app?json=f69ffb42c3424c2bd4f3",
       "hash": "f69ffb42c3424c2bd4f3"
     }
+  ],
+  "adminme": [
+    {
+      "User": "adminme",
+      "app_name": "AA KING PRO",
+      "status": "online",
+      "password": "aakingpro@8573",
+      "upload_type": "api",
+      "cloud_upload_visible": true,
+      "message": "",
+      "domain": "anuambiav2ray.xyz",
+      "post_api": "/v1/json/update",
+      "get_api": "/api/app?json=15a4423fcf80f851d9b4",
+      "hash": "15a4423fcf80f851d9b4"
+    }
   ]
 }
