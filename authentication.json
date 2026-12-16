@@ -1,19 +1,4 @@
 {
-  "Rubel": [
-    {
-      "User": "Rubel",
-      "app_name": "Rk Test VPN",
-      "status": "online",
-      "password": "devtest",
-      "upload_type": "api",
-      "cloud_upload_visible": true,
-      "message": "এটা আমাদের টেস্ট ম্যাসেজ",
-      "domain": "namzulvip.xyz",
-      "post_api": "/v1/json/update",
-      "get_api": "/api/app?json=19f2996a8180e8dfa5cf",
-      "hash": "19f2996a8180e8dfa5cf"
-    }
-  ],
   "Sajib": [
     {
       "User": "Sajib",
@@ -1653,6 +1638,21 @@
       "post_api": "/v1/json/update",
       "get_api": "/api/app?json=0a193f132641ddf10031",
       "hash": "0a193f132641ddf10031"
+    }
+  ],
+  "devtest": [
+    {
+      "User": "devtest",
+      "app_name": "Rk Test VPN",
+      "status": "online",
+      "password": "devtest",
+      "upload_type": "api",
+      "cloud_upload_visible": true,
+      "message": "এটা আমাদের টেস্ট ম্যাসেজ",
+      "domain": "namzulvip.xyz",
+      "post_api": "/v1/json/update",
+      "get_api": "/api/app?json=19f2996a8180e8dfa5cf",
+      "hash": "19f2996a8180e8dfa5cf"
     }
   ]
 }
