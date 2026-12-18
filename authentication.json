@@ -1654,5 +1654,20 @@
       "get_api": "/api/app?json=19f2996a8180e8dfa5cf",
       "hash": "19f2996a8180e8dfa5cf"
     }
+  ],
+  "Chand92636": [
+    {
+      "User": "Chand92636",
+      "app_name": "ZN PROXY",
+      "status": "online",
+      "password": "Chand189301",
+      "upload_type": "api",
+      "cloud_upload_visible": true,
+      "message": "",
+      "domain": "zsproxy.xyz",
+      "post_api": "/v1/json/update",
+      "get_api": "/api/app?json=7726eba01debf8bcfc34",
+      "hash": "7726eba01debf8bcfc34"
+    }
   ]
 }
